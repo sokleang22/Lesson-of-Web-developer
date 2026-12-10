@@ -1,0 +1,84 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+}
+
+body{
+    margin: 30px;
+    font-family: system-ui;
+}
+
+.row{
+    margin-bottom: 30px;
+    line-height: 50px;
+}
+
+.btn, .btn-outline-primary, .btn-outline-Danger, .btn-outline-secondary{
+    padding: 8px 20px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 8px;
+    background-color: #ededed;
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    background-color: rgb(212, 211, 211);
+}
+
+.btn:active{
+    transform: scale(0.95);
+}
+
+.btn-primary{
+    background-color: blue;
+    color: white;
+}
+
+.btn-primary:hover{
+    background-color: blue;
+}
+
+.btn-Secondary{
+    background-color: blueviolet;
+    color: azure;
+}
+
+.btn-Secondary:hover{
+    background-color: beige;
+}
+
+.btn-Danger{
+    background-color: red;
+    color: aliceblue;
+}
+
+.btn-Danger:hover{
+    background-color: black;
+}
+
+.btn-Ghost{
+    background-color: transparent
+}
+
+.btn-outline-primary{
+    background-color: transparent;
+    outline: 1px solid red;
+    color: blueviolet;
+}
+
+.btn-outline-primary:hover{
+    background-color: gray;
+    
+}
+
+.btn-outline-Danger:hover{
+    background-color: aqua;
+}
+
+.btn-outline-Danger{
+    background-color: blanchedalmond;
+}

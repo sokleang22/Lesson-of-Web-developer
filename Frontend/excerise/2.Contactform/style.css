@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #3c983c;
+    font-size: 12px;
+    font-family: system-ui;
+    animation: fadeIn 2s ease-out;
+}
+
+.container{
+    max-width: 400px;
+    background-color: rgb(213, 210, 210);
+    margin: auto;
+    margin-top: 50px;
+    padding: 12px;
+}
+
+#contact h3{
+    font-size: 30px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+#contact h4{
+    font-size: 13px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    
+}
+
+fieldset , div{
+    border: none;
+    margin:20px 0;
+    padding: 0;
+    width: 100%;
+}
+
+#contact input,
+#contact textarea{
+    width: 100%;
+    padding: 13px;
+    border: 4px solid #aaa;
+}
+#contact button{
+    width: 100%;
+    border: none;
+    background-color: #58a658;
+    color: #f5f5f5;
+    padding: 15px;
+    font-size: 15px;
+    transition: all 0.5s;
+    cursor: pointer;
+}
+
+#contact button:hover{
+    background-color: #286b2a;
+}

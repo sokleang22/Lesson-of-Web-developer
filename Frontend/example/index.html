@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+            .container{
+                width: 1000px;
+                background-color: #eee;
+                display: grid;
+                grid-template-rows: 150px 150px;
+                grid-template-columns: 150px 150px 150px;
+                row-gap: 15px;
+                column-gap: 15px;
+                gap: 15px;
+                grid-template-rows: repeat(2, 150px);
+                grid-template-columns: repeat(3, 1fr)
+            }
+
+            .item{
+                padding: 20px;
+                font-size: 30px;
+                font-family: sans-serif;
+                color: rgb(255, 255, 255);
+            }
+
+            .item--1{
+                background-color: orangered;
+                grid-column: 1/4;
+                
+            }
+
+            .item--2{
+                background-color: indigo;
+            }
+
+            .item--3{
+                background-color: blue;
+                
+            }
+
+            .item--4{
+                background-color: purple;
+            }
+
+            .item--5{
+                background-color: brown;
+                grid-column: 1/4;
+            }
+
+            .item--6{
+                background-color: green;
+                grid-column: 1/4;
+            }
+    </style>
+
+    
+</head>
+<body>
+        <div class="container">
+                <div class="item item--1">1.Orange</div>
+                <div class="item item--2">2.Indigo</div>
+                <div class="item item--3">3.Blue</div>
+                <div class="item item--4">4.Purple</div>
+                <div class="item item--5">5.Brown</div>
+                <div class="item item--6">6.Green</div>
+        </div>
+</body>
+</html>
